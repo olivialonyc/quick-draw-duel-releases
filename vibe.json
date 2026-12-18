@@ -1,0 +1,25 @@
+{
+  "name": "Quick-Draw Reaction Duel",
+  "slug": "quick-draw-duel",
+  "appType": "esp32_firmware",
+  "targetHardware": "Waveshare ESP32-S3-Touch-LCD-1.83",
+  "hardwareId": "waveshare-esp32-s3-touch-lcd-1.83",
+  "version": "1.0.0",
+  "category": "hardware",
+  "price": "0.00",
+  "pricing": "Free",
+  "icon": "🤠",
+  "description": "Back-to-back quick-draw reaction duel over ESP-NOW with desert sunset countdown, QMI8658 holster-draw detection, millisecond reaction timer, false-start buzzer, and solo best-streak mode. Built for Waveshare ESP32-S3-Touch-LCD-1.83 smartwatch (240x284 ST7789P, CST816D touch, QMI8658 IMU).",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "firmwareName": "quick-draw-duel-firmware-v1.0.bin",
+  "networkAllow": [],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ]
+}
